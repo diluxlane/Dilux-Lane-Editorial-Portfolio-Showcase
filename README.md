@@ -4,7 +4,7 @@
 
 An editorial personal portfolio for Dilux Lane: a cinematic intro, reading progress, sticky navigation, scroll reveals, and an enquiry dialog that opens a ready-to-send WhatsApp or email draft. The site sends nothing, stores nothing and sets no cookies.
 
-Presented by Zyberlane. Inspired by Gireesh Kumar Reddy, whose original REDDY website this portfolio adapts, with permission.
+Presented by Zyberlane. Inspired by Gireesh Kumar Reddy, whose original REDDY website this portfolio adapts.
 
 Built with HTML, CSS and vanilla JavaScript. No framework, no build step at runtime, no analytics.
 
