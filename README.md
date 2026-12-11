@@ -1,11 +1,22 @@
 # EDITORIAL
 
-An editorial personal portfolio: a cinematic intro, reading progress, sticky navigation, scroll reveals and an enquiry dialog that opens a ready-to-send WhatsApp or email draft. The site sends nothing, stores nothing and sets no cookies.
+An editorial personal portfolio for Dilux Lane: a cinematic intro, reading progress, sticky navigation, scroll reveals, and an enquiry dialog that opens a ready-to-send WhatsApp or email draft. The site sends nothing, stores nothing and sets no cookies.
 
-This is an independent concept project, not a commercial product.
+Presented by Zyberlane. Inspired by Gireesh Kumar Reddy, whose original REDDY website this portfolio adapts, with permission.
 
-**Live site:** https://dilux-lane-editorial-portfolio-zyberlane.vercel.app
+Built with HTML, CSS and vanilla JavaScript. No framework, no build step at runtime, no analytics.
 
-Built with HTML, CSS and vanilla JavaScript. No backend, no analytics.
+## What is here
 
-Adapted and presented by Zyberlane. Inspired by Gireesh Kumar Reddy.
+- `1-screenshot.jpg`: the hero as it renders today, the owner's own photograph shown at its true 3:2 aspect, uncropped.
+- The source itself stays private. This repository is the public record of the build.
+
+## Credits, terms and privacy
+
+The footer ends the page with "Presented by Zyberlane", linking to https://zyberlane.com in a new tab, and a small circular "i" that opens one card holding the credits, terms, copyright and privacy notes.
+
+Nothing is sold here. Booking is a demonstration only: the form opens a draft in the visitor's own apps and nothing is sent, stored or reserved automatically.
+
+## Live
+
+Deployment to Vercel is pending; the production alias will be https://dilux-lane-editorial-portfolio-zyberlane.vercel.app.
