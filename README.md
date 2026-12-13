@@ -17,8 +17,8 @@ Built with HTML, CSS and vanilla JavaScript. No framework, no build step at runt
 
 The footer ends the page with "Presented by Zyberlane", linking to https://zyberlane.com in a new tab, and a small circular "i" that opens one card holding the credits, terms, copyright and privacy notes.
 
-Nothing is sold here. Booking is a demonstration only: the form opens a draft in the visitor's own apps and nothing is sent, stored or reserved automatically.
+Nothing is sold here. Booking is a demonstration only: the form opens a WhatsApp or email draft in the visitor's own apps, addressed to the studio's business number, and nothing is sent, stored or reserved automatically.
 
 ## Live
 
-Deployment to Vercel is pending; the production alias will be https://dilux-lane-editorial-portfolio-zyberlane.vercel.app.
+https://dilux-lane-editorial-portfolio-zyberlane.vercel.app
